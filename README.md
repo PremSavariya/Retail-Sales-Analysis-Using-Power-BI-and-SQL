@@ -37,4 +37,5 @@ For this project, I used the **Retail Shop Sales** dataset from Kaggle. I perfor
 - Provided insights to support data-driven decision-making
 
 ## Dashboard Preview
-
+![Dashboard Screenshot](Retail_Shop_Sales1.png)
+![Dashboard Screenshot](Retail_Shop_Sales2.png)
